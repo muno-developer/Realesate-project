@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A luxury real estate landing page showcasing million-dollar estates with cinematic visuals, immersive storytelling, and responsive design."
+    />
+    <title>Échelon Estates | Unreal Luxury Real Estate</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero" id="home">
+      <video
+        class="hero__video"
+        autoplay
+        muted
+        loop
+        playsinline
+        poster="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=80"
+        aria-hidden="true"
+      >
+        <source
+          src="https://player.vimeo.com/external/434045526.sd.mp4?s=ce6a47b95df5ab81595f6ce4fe495f5712d3de7f&profile_id=139&oauth2_token_id=57447761"
+          type="video/mp4"
+        />
+      </video>
+      <div class="hero__veil"></div>
+
+      <nav class="nav container" aria-label="Primary Navigation">
+        <a href="#home" class="brand">Échelon Estates</a>
+        <button class="nav__toggle" aria-expanded="false" aria-controls="mobile-menu">
+          Menu
+        </button>
+        <div class="nav__menu" id="mobile-menu">
+          <a href="#listings">Listings</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+          <a class="btn btn--ghost" href="#contact">Book a Tour</a>
+        </div>
+      </nav>
+
+      <div class="hero__content container reveal">
+        <p class="kicker">UNREAL VISUALS · GLOBAL LUXURY</p>
+        <h1>Million-dollar estates, presented with cinematic precision.</h1>
+        <p>
+          We curate extraordinary homes for elite buyers. From sculptural villas to skyline penthouses,
+          every listing is staged to feel iconic, immersive, and unforgettable.
+        </p>
+        <div class="hero__actions">
+          <a class="btn" href="#listings">Explore Signature Homes</a>
+          <a class="btn btn--ghost" href="#experience">See Our Approach</a>
+        </div>
+      </div>
+
+      <div class="hero__scroll">Scroll to discover</div>
+    </header>
+
+    <main>
+      <section class="stats container reveal" aria-label="Trust Metrics">
+        <article>
+          <h2>$1.2B+</h2>
+          <p>Portfolio represented in prime luxury markets.</p>
+        </article>
+        <article>
+          <h2>340+</h2>
+          <p>Exclusive tours hosted for qualified global clients.</p>
+        </article>
+        <article>
+          <h2>99%</h2>
+          <p>Client satisfaction in private high-value deals.</p>
+        </article>
+      </section>
+
+      <section class="section" id="listings">
+        <div class="container">
+          <div class="section__head reveal">
+            <p class="kicker">FEATURED COLLECTION</p>
+            <h2>Homes worth more than a million — designed to astonish.</h2>
+          </div>
+
+          <div class="cards">
+            <article class="card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1613553497126-a44624272024?auto=format&fit=crop&w=1200&q=80"
+                alt="Cinematic luxury villa with infinity pool"
+              />
+              <div class="card__body">
+                <h3>Obsidian Cliff Villa</h3>
+                <p>Malibu, California</p>
+                <strong>$3,100,000</strong>
+              </div>
+            </article>
+
+            <article class="card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=crop&w=1200&q=80"
+                alt="Modern luxury estate with geometric architecture"
+              />
+              <div class="card__body">
+                <h3>Glassline Horizon House</h3>
+                <p>Austin, Texas</p>
+                <strong>$1,750,000</strong>
+              </div>
+            </article>
+
+            <article class="card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1600210492493-0946911123ea?auto=format&fit=crop&w=1200&q=80"
+                alt="High-rise penthouse with panoramic city lights"
+              />
+              <div class="card__body">
+                <h3>Noir Sky Penthouse</h3>
+                <p>New York, New York</p>
+                <strong>$4,450,000</strong>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section experience" id="experience">
+        <div class="container experience__grid">
+          <div class="experience__media reveal">
+            <img
+              src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=80"
+              alt="Luxury living room with floor-to-ceiling windows"
+            />
+          </div>
+          <div class="experience__text reveal">
+            <p class="kicker">VISUALIZATION-FIRST EXPERIENCE</p>
+            <h2>Built to feel premium on desktop and flawless on phone.</h2>
+            <p>
+              We blend motion, contrast, and composition to create emotional impact without compromising performance.
+              Every section is engineered for responsive elegance and effortless mobile browsing.
+            </p>
+            <ul>
+              <li>Immersive hero video and layered depth effects</li>
+              <li>Smooth reveal motion tuned for subtle sophistication</li>
+              <li>Optimized responsive grids and fluid typography</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer section" id="contact">
+      <div class="container footer__content reveal">
+        <p class="kicker">PRIVATE CONCIERGE ACCESS</p>
+        <h2>Let us find your next unreal million-dollar property.</h2>
+        <p>Share your goals and our advisors will prepare a curated shortlist within 24 hours.</p>
+        <a class="btn" href="mailto:concierge@echelonestates.com">Request Private Consultation</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
